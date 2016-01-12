@@ -1,7 +1,7 @@
 Kontakt
 ![](https://github.com/itggot-stefan-chan/Resturang-Tranan/blob/master/20160112_133657.jpg)
 
-Kontaktinformationen la vi en ruta som ligger vid en optimal plats på sidan för fokus, vi länkar också google maps för att kunna ge användaren en karta som hjälper att navigera till restaurangen.
+Kontaktinformationen la vi i en ruta som ligger vid en optimal plats på sidan för fokus, vi länkar också google maps för att kunna ge användaren en karta som hjälper att navigera till restaurangen.
 
 ***
 
