@@ -1,3 +1,5 @@
 Vi skapade en standard mall för huvudsida och de linkade sidorna, en problem uppstod i planeringen där logon inte hamnade korrekt utan att slänga strukturen i kaos. Detta åtgärdades vid vår femte commit då vi hamrade ut en färdig och funktionell header som våra sidor ska använda.
 
 Nu arbetar vi på menyn som egentligen skulle ha en expanderingsgrej för att hålla mängden objekt visade låga, det var javascriptområdet som vi inte har lärt oss än och vi beslöt att ersätta iden med listor som gör jobbet lika bra.
+
+Vi beslöt också med att vi inte kan javascript än att ta bort lokalöversikten från bordbokningssidan.
