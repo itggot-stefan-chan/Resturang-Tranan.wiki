@@ -3,3 +3,6 @@ Vi skapade en standard mall för huvudsida och de linkade sidorna, en problem up
 Nu arbetar vi på menyn som egentligen skulle ha en expanderingsgrej för att hålla mängden objekt visade låga, det var javascriptområdet som vi inte har lärt oss än och vi beslöt att ersätta iden med listor som gör jobbet lika bra.
 
 Vi beslöt också med att vi inte kan javascript än att ta bort lokalöversikten från bordbokningssidan.
+
+
+Vi skapde listorna samt divs och la in det i menyn, lorem-generator används.
