@@ -11,3 +11,5 @@ Vi skapde listorna samt divs och la in det i menyn, lorem-generator används.
 I bokningssidan skapade vi en mockformulär med en textruta med specifika önskemål. Vi gjorde detta baserad från våra paper mockups och scenario. Sidorna är för det mesta tomt. 
 
 Efter lite mer tänkande, bestämde vi att ta bort take-away sidan eftersom det var både jobbigt och inte nödvändigt. De flesta restauranger baserar sin take-away på att man ringer till de eller beställer på plats. Telefonnummer kan vi lägga in i kontakt.
+
+Efter en del försök av att mobilanpassa sidan så bestämde jag(Stefan) att ta bort bildspelet eftersom det egentligen är för estetisk utseende och har ingenting med sidan att göra. Genom att ta bort den blev det enklare att mobilanpassa sidan och huvudsidan har blivit mobilanpassad, resterande sidor är menysidan. Efter det så och lite finslippning borde vi vara klara.
