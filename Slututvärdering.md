@@ -1,0 +1,5 @@
+Under projektens gång tyckte jag att allt gick lite upp och ner. För det mesta höll vi till planen och redigerade oftast bort det som såg ut bra att ha på papper, men var egentligen inte nödvändigt. Vi kunde komma igång fort genom en existerande mall från en tidigare projekt vilket gjorde att vi inte behöver spendera tid på att skriva upp koden. 
+
+När det kommer till bildhanteringen så behövdes bara två bilder, en logo och en bakgrundsbild. Det enda vi ändrade från originalet var bildstorleken, alltså vi ändrade bildstorleken så passade med body och logo divarna. Till kodning hade vi inte större problem, de problem som kom var oftast inte mer om hur man att lägga divarna i rätt plats på koden. CSS var däremot vår största fiende under hela projektet, vi förlorade timmar på att få vissa saker på rätt plats och sedan i slutet att mobilanpassa sidan vilket ledde till att vi skärde bort bildspelet.
+
+Allt i allt, så tycker vi att för vår första gång att sidan lyckades. Vi nådde de kraven som specificerades och sidan ser inte dåligt ut. Mobilanpassningen kunde har gått bättre, men det är i alla fall i vår ögon hyfsad bra.
